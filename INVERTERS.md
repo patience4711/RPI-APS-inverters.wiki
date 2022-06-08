@@ -10,6 +10,6 @@ If this failes you should check the inverters serial nr. , the wiring and/or mov
 When the registering and pairing was successfull, the inverter will be polled for data every 5 minutes. The inverter sends the level of produced energy from which an increase per 5 minutes is calculated. From this value the power is calulated and both values are saved in the database invData.
 In the frontpage the energy value from the inverter is shown.
 ## inverter resets
-When the inverter gets not enough light it stops working. This can happen due to a solar eclipse or a very dark shower. Also during twilight this can happen on very cloudy days.
-If the inverter restarts when the lightconditions have improved, the energy value is reset to null. So the value in the frontpage may be incorrect due to a reset of the inverter. This can be checked in the journal. The energy increases in the database will be correct however. So the total energy in the database at the end of the day is also correct.<br><br>
-This means that the reported produced energy in the database is invulnerable for the inverter resets. So the charts and statistics will be correct the next day.
+When the inverter gets not enough light it stops working. This can happen due to a solar eclipse or a very dark shower. Also during twilight this can happen on very cloudy days. And ofcourse at sunset.
+If the inverter restarts when the lightconditions have improved, the energy value is reset to null. So the value in the frontpage is in fact incorrect after a reset of the inverter. This can be checked in the journal. The energy increases in the database will be correct however. So the total energy in the database at the end of the day is also correct.<br><br>
+This means that the reported produced energy in the database is invulnerable for the inverter resets. The charts and statistics will be correct.
