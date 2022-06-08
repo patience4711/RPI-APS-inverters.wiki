@@ -1,3 +1,6 @@
+## important
+The influxDB service is not started directly at boot of the RPI-ECU. It can take a long time before it is running. It seems to index its databases first. <br>
+No maintenance / backup / restore can be done before it is running. With the health check we can test whether it is running or not.
 ## purpose
 The measured values from the inverters are stored in databases. The daily energy increases and calculated powervalues are stored in invData. The Energy values from this database are each day totalized and stored in invEnergy. The databases are used to make charts and statistics.  
 
