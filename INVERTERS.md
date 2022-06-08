@@ -1,0 +1,15 @@
+## registering
+Go to ****menu->inverters****, click add and fill-up the form. You should provide a 12 characters inverter serial nr. which can be found on the housing of the inverter. When ready click save, a file will be saved with the inverterdata. 
+<br>Now you can wipe eventual data in the database for this inverter. Go to ****menu->databases****, choose the inverter number an choose wipe values of both invData and invEnergy.<br>
+As a result you will have a fresh registered inverter with empty databases.
+## pairing
+The inverter should be binded to the Zigbee network. First the Zigbee hardware should be wired and checked. Now Go to ****menu->inverters**** and click 'pair in the menu bar left-below. In the next page you can choose the inverter you like to pair amd click 'pair' in the menu bar right below.
+Now the pairing starts and the results are shown in the page.<br>
+If this failes you should check the inverters serial nr. , the wiring and/or move closer to the inverter.
+## polling
+When the registering and pairing was successfull, the inverter will be polled for data every 5 minutes. The inverter sends the level of produced energy from which an increase per 5 minutes is calculated. From this value the power is calulated and both values are saved in the database invData.
+In the frontpage the energy value from the inverter is shown.
+## inverter resets
+When the inverter gets not enough light it stops working. This can happen due to a solar eclipse or a very dark shower. Also during twilight this can happen on very cloudy days.
+If the inverter restarts when the lightconditions have improved, the energy value is reset to null. So the value in the frontpage may be incorrect due to a reset of the inverter. This can be checked in the journal. The energy increases in the database will be correct however. So the total energy in the database at the end of the day is also correct.<br><br>
+This means that the reported produced energy in the database is invulnerable for the inverter resets. So the charts and statistics will be correct the next day.
