@@ -3,9 +3,10 @@ Go to ****menu->inverters****, click add and fill-up the form. You should provid
 <br>Now you can wipe eventual data in the database for this inverter. Go to ****menu->databases****, choose the inverter number an choose wipe values of both invData and invEnergy.<br>
 As a result you will have a fresh registered inverter with empty databases.
 ## pairing
-The inverter should be binded to the Zigbee network. First the Zigbee hardware should be wired and checked. Now Go to ****menu->inverters**** and click 'pair in the menu bar left-below. In the next page you can choose the inverter you like to pair amd click 'pair' in the menu bar right below.
+The inverter should be binded (paired) to the Zigbee network. First the Zigbee hardware should be wired and checked. <br>
+Let's assume you want to pair inverter0. Go to ****menu->inverters**** and click inv0 in the upper menu bar. You should see its data and the status 'unpaired'. Now click 'pair in the menu bar left-below. In the next page you can choose the inverter you like to pair and click 'pair' in the menu bar right below.
 Now the pairing starts and the results are shown in the page.<br>
-If this failes you should check the inverters serial nr. , the wiring and/or move closer to the inverter.
+If this failes you should check the inverters serial nr. , the wiring and/or move closer to the inverter. If pairing was successfull, the inverters status wil show its short id e.g. 0xAB12. 
 ## polling
 When the registering and pairing was successfull, the inverter will be polled for data every 5 minutes. The inverter sends the level of produced energy from which an increase per 5 minutes is calculated. From this value the power is calulated and both values are saved in the database invData.
 In the frontpage the energy value from the inverter is shown.
