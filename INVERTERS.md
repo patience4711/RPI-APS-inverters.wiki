@@ -2,6 +2,9 @@
 Go to ****menu->inverters****, click add and fill-up the form. You should provide a 12 characters inverter serial nr. which can be found on the housing of the inverter. When ready click save, a file will be saved with the inverterdata. 
 <br>Now you can wipe eventual data in the database for this inverter. Go to ****menu->databases****, choose the inverter number an choose wipe values of both invData and invEnergy.<br>
 As a result you will have a fresh registered inverter with empty databases.
+![inv_reg](https://user-images.githubusercontent.com/12282915/172847623-80232d19-05ee-4c9f-8952-7bc43c7d74fa.jpg)
+
+
 ## pairing
 The inverter should be binded (paired) to the Zigbee network. First the Zigbee hardware should be wired and checked. <br>
 Let's assume you want to pair inverter0. Go to ****menu->inverters**** and click inv0 in the upper menu bar. You should see its data and the status 'unpaired'. Now click 'pair in the menu bar left-below. In the next page you can choose the inverter you like to pair and click 'pair' in the menu bar right below.
