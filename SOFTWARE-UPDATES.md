@@ -7,5 +7,5 @@ The procedure is as follows (assuming you have another sd-card):
 - burn the image on the sd-card.
 - wait until midnight time has passed. Now make a backup of your system. Please see [backup](https://github.com/patience4711/RPI-APS-inverters/wiki/DATABASES#backup)
 - install the new sd-card (or rewrite the old one first) and boot up the system. Expand the filesystem and reboot.
-- wait until influxDB is running (menu->databases->healthcheck influx).
+- wait until influxDB is running (****menu->databases->healthcheck influx****).
 - restore the databases. Please see [restore](https://github.com/patience4711/RPI-APS-inverters/wiki/DATABASES#restore) 
