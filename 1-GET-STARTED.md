@@ -27,7 +27,7 @@ Now choose the commands to wipe the databases (see picture)<br><br>
 Alternatively you can do a factory reset to wipe out all remains of my inverters and databases. <br>
 ![DBWIPE](https://user-images.githubusercontent.com/12282915/172661070-2673af4b-95cb-40eb-b3a1-a3dbb14be25a.jpg)
 ## timekeeping
-Next we should setup the timekeeping. In ****menu->info**** you can check the systemtime. Your timezone is currently suitible for Europe. If this isn't correct, go to ****menu->system->timez**** and set the correct timezone.<br>
+Next we should setup the timekeeping. In ****menu->info**** you can check the systemtime. Your timezone is currently suitable for Europe. If this isn't correct, go to ****menu->system->timez**** and set the correct timezone.<br>
 In the menuitem 'settings' you have to enter the geographical coordinates of your location (google for latitude on your city). Now your system can determine sunset and sunrise.
 
 ## restore databases
