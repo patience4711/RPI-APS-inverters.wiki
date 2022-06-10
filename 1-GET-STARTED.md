@@ -34,7 +34,7 @@ In the menuitem 'settings' you have to enter the geographical coordinates of you
 If you want to restore your former system, now is the moment. Please see [database restore](https://github.com/patience4711/RPI-APS-inverters/wiki/DATABASES#restore)
 
 ## inverters
-Now you can register your inverters to the system. Go to ****menu->inverters****, click add and fill up the form. The inverters serial nr you can find on the sticker on the housing of the inverter.<br><br>
+Now you can register your inverters to the system. Go to [inverters](https://github.com/patience4711/RPI-APS-inverters/wiki/3-INVERTERS#registering)to find out how to do it.<br><br>
  
 ## other settings
 In the menuitem 'settings' you have to enter the id. nr. for the zigbee coordinator, this must be a 12 character string, like D6B3011B9780.<br>
