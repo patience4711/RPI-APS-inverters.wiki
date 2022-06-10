@@ -11,7 +11,7 @@ The zigbee module you have to flash with the relative firmware (see chapter ZIGB
 Use the dupontwires to connect your zigbee module to the Raspberry. In case of the cc2531 you need some soldering skills.<br>
 ![WIRING_RPIECU](https://user-images.githubusercontent.com/12282915/172603002-38053e74-27e7-4e81-86b7-6ec468004fbc.jpg)<br>
 
-## power up
+## power up and connect to wifi.
 If you connect the power, the rpi boots and starts an accesspoint that you have to use for the connection with your wifi network.<br>
 Open the wifi settings on your computer/tablet/phone. After a while you will see an accesspoint RadioAP. Connect to it with the paswd 'rpiradio'.
 Now browse to http://192.168.4.1/ and enter your wifi credentials as well as a userename/password for the security of your webpages. Click save and wait for the reboot button to appear. Click it. note: The security credentials are needed to get access to the settings of your ECU.
