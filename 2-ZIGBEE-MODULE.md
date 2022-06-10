@@ -18,8 +18,7 @@ When flash_cc2531 is installed we connect the zigbee to the rpi according the di
 Now we can issue some commands to erase and flash the module.
 When successfully flashed we reconnect the cc25xx to our ESP.
 <br>
-![WIRING_FLASH](https://user-images.githubusercontent.com/12282915/172840511-464fbb3f-e0ae-4230-96ee-84b68e0768bc.jpg)
-
+![WIRING_FLASH](https://user-images.githubusercontent.com/12282915/173028535-1d47ca8b-18e1-45a7-af79-8bcf99d6fc25.jpg)
 
 ## operation
 Please note that for the normal operation the cc2530 should be wired according to the picture below.<br>
