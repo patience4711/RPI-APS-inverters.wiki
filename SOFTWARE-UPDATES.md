@@ -1,5 +1,5 @@
 ## update packages
-Software upgrades are issued as packages like 'ecu_swupdate_04-02-2022.tar'. It would be wise to make a directory in your computer to save these packages in. You have to install them all so some administration would be handy. 
+Software upgrades are issued as packages like 'ecu_swupdate_04-02-2022.tar'. It would be wise to make a directory in your computer to save these packages in. You have to install them all so some administration would be handy. I is harmless to install a package more than once but the installations should always be done in the correct order. 
 
 ## new image
 Sometimes the software is not upgradable anymore. In that case a new image is issued. In those cases you can make a backup of your databases first.
