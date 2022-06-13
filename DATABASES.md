@@ -12,7 +12,11 @@ You can issue some commands to maintain your databases. Got to ****menu->databas
 You can also edit the values for a certain date/inverter in the energy database. (****menu->databases->edit****). 
 
 ## backup
-When you have been using the RPI_ECU and you need to install a new sd-card, you can backup your existing databases. Go to the ****menu->databases->backup**** and follow the leads.
+When you have been using the RPI_ECU and you need to install a new sd-card, you can backup. This contains
+- your existing databases. 
+- your settings
+ 
+Go to the ****menu->databases->backup**** and follow the leads.
 Now a file will be made that you can download to your computer.
 
 ## restore
