@@ -6,7 +6,7 @@ The measured values from the inverters are stored in databases. The daily energy
 
 ## cleaning.
 When you installed a new sd-card image, your system contains an inverter and its data in the database. You should remove that.
-<br> Please see [here](https://github.com/patience4711/RPI-APS-inverters/wiki/1-COMMISSIONING#clean-databases) 
+<br> Please see [here](https://github.com/patience4711/RPI-APS-inverters/wiki/1-PUT-INTO-USE#clean-databases) 
 
 ## maintenance
 You can issue some commands to maintain your databases. Got to ****menu->databases**** and choose an action.<br>
