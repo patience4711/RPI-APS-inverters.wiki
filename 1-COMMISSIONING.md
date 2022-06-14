@@ -9,7 +9,7 @@ You should start with expanding the filesystem. Go to the menu 'system' and clic
 After the necessary reboot you should wait for influxDB to run before taking further steps.<br>
 When you go to ****menu->databases**** you click 'choose action->healthcheck influx' to find out if influxDB is running.
 ## clean databases
-There is data from my inverter0 present so this should be wiped. Go to ****menu->databases**** and make sure influxdb is running by using the 'healthcheck influxdb' command.<br>
+In the disk image there is data from my inverter0 present so this should be wiped. Go to ****menu->databases**** and make sure influxdb is running by using the 'healthcheck influxdb' command.<br>
 Now choose the commands to wipe the databases (see picture)<br><br>
 Alternatively you can do a factory reset to wipe out all remains of my inverters and databases. <br>
 ![DBWIPE](https://user-images.githubusercontent.com/12282915/172661070-2673af4b-95cb-40eb-b3a1-a3dbb14be25a.jpg)
