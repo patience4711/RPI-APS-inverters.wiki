@@ -4,6 +4,10 @@ No maintenance / backup / restore can be done before it is running. With the 'he
 ## purpose
 The measured values from the inverters are stored in databases. The daily energy increases and calculated powervalues are stored in database 'invData'. The Energy values from this database are totalized each day and stored in 'invEnergy'. The databases are used to make charts and statistics and to keep history.  
 
+## cleaning.
+When you installed a new sd-card image, your system contains an inverter and its data in the database. You should remove that.
+<br> Please see 
+
 ## maintenance
 You can issue some commands to maintain your databases. Got to ****menu->databases**** and choose an action.<br>
 - healthcheck will show you whether the influxDB is running or not.
