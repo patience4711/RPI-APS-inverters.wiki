@@ -1,3 +1,4 @@
+You should at least have your raspberry prepared with the sd-card installed. The zigbee module you could connect later.
 ## power up and connect to wifi.
 If you connect the power, the rpi boots and starts an accesspoint that you have to use for the connection with your wifi network.<br>
 Open the wifi settings on your computer/tablet/phone. After a while you will see an accesspoint RadioAP. Connect to it with the paswd 'rpiradio'.
