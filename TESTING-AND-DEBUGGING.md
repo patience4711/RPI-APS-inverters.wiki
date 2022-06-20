@@ -25,3 +25,6 @@ When there is 'no answer' insteat of inMessage, there is no response.
 ## polling
 We can poll manually to see the issued command and the extracted inverter data.
 If we want to poll inverter 0 we issue '10;poll=0'
+
+## error codes
+- zigbee errors: [read here](https://cupdf.com/document/z-stack-monitor-and-test-api.html?page=16)
