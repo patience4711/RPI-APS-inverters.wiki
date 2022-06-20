@@ -11,7 +11,13 @@ Let's assume you want to pair inverter0. Go to ****menu->inverters**** and click
 Now the pairing starts and the results are shown in the page.<br>
 If this failes you should check the inverters serial nr. , the wiring and/or move closer to the inverter. If pairing was successfull, the inverters status wil show its short id e.g. 0xAB12. 
 ## polling
-When the registering and pairing was successfull, the inverter will be polled for data every 5 minutes. The inverter sends the level of produced energy from which an energy increase per 5 minutes is calculated. From this value the power is calulated and both values are saved in the database invData.<br><br>
+When the registering and pairing was successfull, the inverter will be polled for data every 5 minutes. The inverter sends the level of produced energy from which an energy increase per 5 minutes is calculated. From this value the power is calulated and both values are saved in the database invData.<br>
+example: 
+- 10:00hr poll 1: energy1 10000Wh  time1: 300000<br>
+- 10:05hr poll 2: energy2 10025Wh   time2: 300300
+- 10:05hr Energy increase = poll 2 -/- poll 1 = 25wh ---> store in database
+- 10:05hr 25Wh = 25/(time2-/-time1) = 25/300 = 0,08333(Wsec). Power Wh = energy increase(Wsec) * 3600 = 300(Wh) ----> store in database<br>
+
 In the frontpage and mqttt messages, the energy value from the inverter is reflected. This is so because otherwise this value would have to be queried from the database, which is a time consuming process which would also leads to too much wear of the sd-card. 
 ## inverter resets
 When the inverter gets not enough light it stops working. This can happen due to a solar eclipse or a very dark shower. Also during twilight this can happen on very cloudy days. And ofcourse at sunset.
