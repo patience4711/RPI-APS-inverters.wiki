@@ -18,8 +18,9 @@ example:
 - 10:05hr Energy increase = poll 2 -/- poll 1 = 25wh ---> store in database
 - 10:05hr 25Wh = 25/(time2-/-time1) = 25/300 = 0,08333(Wsec). Power Wh = energy increase(Wsec) * 3600 = 300(Wh) ----> store in database<br>
 
-In the frontpage and mqttt messages, the energy value from the inverter is reflected. This is so because otherwise this value would have to be queried from the database, which is a time consuming process which would also leads to too much wear of the sd-card.<br>
-The automatic polling can be disabled so that a manual means of polling is possible. Please see 'menu->settings' 
+In the frontpage and mqttt messages, the energy value from the inverter is reflected. This is so because otherwise this value would have to be queried from the database, which is a time consuming process which would also leads to too much wear of the sd-card.<br><br>
+### autopolling:
+The automatic polling can be disabled so that a manual means of polling is possible. Please see '****menu->settings->autopoll****'. This is only possible during the set period of daylight. Please see '****menu->settings->polloffset****'. 
 ## inverter resets
 When the inverter gets not enough light it stops working. This can happen due to a solar eclipse or a very dark shower. Also during twilight this can happen on very cloudy days. And ofcourse at sunset.
 If the inverter restarts when the lightconditions have improved, the energy value it reports starts from null. So the value in the frontpage is in fact incorrect after a reset of the inverter. This can be checked in the journal. The energy increases in the database will be correct however. So the total energy in the database at the end of the day is also correct.<br><br>
