@@ -18,7 +18,7 @@ example:
 - 10:05hr Energy increase = poll 2 -/- poll 1 = 25wh ---> store in database
 - 10:05hr 25Wh = 25/(time2-/-time1) = 25/300 = 0,08333(Wsec). Power Wh = energy increase(Wsec) * 3600 = 300(Wh) ----> store in database<br>
 
-In the frontpage and mqttt messages, the energy value from the inverter is reflected. This is so because otherwise this value would have to be queried from the database, which is a time consuming process which would also leads to too much wear of the sd-card.<br><br>
+In the frontpage and mqttt messages, the energy value from the inverter is reflected. This is so because otherwise this value would have to be queried from the database, which is a time consuming process which would also leads to too much wear of the sd-card.
 ### autopolling:
 The automatic polling can be disabled so that a manual means of polling is possible. Please see '****menu->settings->autopoll****'. This is only possible from inside your network and during the set period of daylight. Please see '****menu->settings->polloffset****'. 
 ## inverter resets
