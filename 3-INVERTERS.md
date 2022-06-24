@@ -17,6 +17,7 @@ example:
 - 10:05hr poll 2: energy2 10025Wh   time2: 300300
 - 10:05hr Energy increase = poll 2 -/- poll 1 = 25wh ---> store in database
 - 10:05hr 25Wh = 25/(time2-/-time1) = 25/300 = 0,08333(Wsec). Power Wh = energy increase(Wsec) * 3600 = 300(Wh) ----> store in database<br>
+- 10:05hr the polled energy value itself is stored in ramdisk and displayed in webpage/mqtt as en[0.1.2.3] and totalen
 
 In the frontpage and mqttt messages, the energy value from the inverter is reflected. This is so because otherwise this value would have to be queried from the database, which is a time consuming process which would also leads to too much wear of the sd-card.
 ### autopolling:
