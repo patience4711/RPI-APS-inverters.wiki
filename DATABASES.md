@@ -25,4 +25,6 @@ Now a file will be made that you can download to your computer.
 
 ## restore
 When you have a backup and want to restore it, (p.e. when you installed a new sd-card) you should do this in the period between midnight and wake-up of the system.<br>Make sure that the influx db is running (****menu->databases->healthcheck influx****) and you expanded the filesystem.
-Go to ****menu->databases->restore**** and follow the leads.
+Go to ****menu->databases->restore**** and follow the leads. 
+You can check the results by running a query via the menu databases for a date that should have data.
+The restore sometimes does not succeed the first time. Jou can just try it a second time or more until it succeeded.
