@@ -3,7 +3,8 @@ If there are issues regarding the zigbee module, please read the issues there to
 <br><br>
 As from version 3_0 there is a new navigation setup implemented. In the frontpage we get a summary of all inverters and totals. From there we can navigate to the detailed figures of an inverter.<br>
 some screenshots:
-![screenshots](https://user-images.githubusercontent.com/12282915/176701958-4bf94afb-b9ef-4d8f-bb8f-05b40285c7ef.jpg)
+![Naamloos](https://user-images.githubusercontent.com/12282915/178505723-2d021171-2067-4938-b193-ccf9e4bd2155.jpg)
+
 
 
 
