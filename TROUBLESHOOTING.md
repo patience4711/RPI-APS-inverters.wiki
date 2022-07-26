@@ -3,7 +3,9 @@ The zigbee seem to work but pairing does not succeed.
 - change the ecu-id to D8A3011B9780 , this has proven to work. 
 ## system seems slow.
 Some pages need a lot of calculation before ready. This may slow down the reaction speed of the webinterface. You can improve this by installing 'zram-swap'. This patch uses the memory insteat of the sdcard for swapping, which makes it faster.<br>
+You can install this software patch [ecu_swupgrade_zram.tar](https://1drv.ms/u/s!AkMG5FvUwhedi2PFOUDRJR9RuR7y?e=URMg97)
 
+or<br>
 ssh into your ecu, login als root. you are in the directory /root. Now:
 
 _git clone https://github.com/foundObjects/zram-swap.git_<br>
