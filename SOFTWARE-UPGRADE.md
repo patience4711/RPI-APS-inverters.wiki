@@ -1,5 +1,6 @@
 ## software upgrade
 The software can be upgraded to new versions without losing data or settings. Just download the .tar package and install it. Please see ****menu->system->update****<br>
+You have to download the ecu_swupdate_xxx.tar package and install it. Check the results that are displayed in the outputfield for errors.<br>
 Software upgrades are issued as packages like 'ecu_swupdate_v3_2.tar'. It would be wise to make a directory in your computer to save these packages in.  It is harmless to install a package more than once.  
 
 ## new image
