@@ -14,7 +14,7 @@ edit /etc/sysctl.conf:
 _nano /etc/sysctl.conf_
 
 add at the end of the file:<br>
-****************** hansiart mods **********
+****************** hansiart mods **********<br>
 vm.vfs_cache_pressure=500<br>
 vm.swappiness=100<br>
 vm.dirty_background_ratio=1<br>
