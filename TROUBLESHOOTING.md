@@ -2,7 +2,7 @@
 The zigbee seem to work but pairing does not succeed.
 - change the ecu-id to D8A3011B9780 , this has proven to work. 
 ## system seems slow.
-Some pages need a lot of calculation before ready. This may slow down the reaction speed of the webinterface. You can improve this by installing 'zram-swap'. This patch uses the memory insteat of the sdcard for swapping, which makes it faster.<br>
+As off version 3_2 there are more data displayed on some pages. These pages need much more calculation before ready. This may slow down the reaction speed of the webinterface. You can improve this by installing 'zram-swap'. This patch uses the memory insteat of the sdcard for swapping, which makes it a lot faster.<br>In addition, the SD card wears less.<br>
 You can download this software patch here: [ecu_swupgrade_zram.tar](https://1drv.ms/u/s!AkMG5FvUwhedi2PFOUDRJR9RuR7y?e=URMg97) <br>
 and install it via ****menu->system->update**** just like a normal software upgrade.
 
