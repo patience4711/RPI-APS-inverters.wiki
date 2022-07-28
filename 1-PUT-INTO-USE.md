@@ -6,6 +6,7 @@ Now browse to http://192.168.4.1/ and enter your wifi credentials as well as a u
 <br>
 Next the Raspberry reboots and tries to connect to your wifi. This may take a while! You can find your Raspberry's ip address by browsing to http://rpiecu.local/. Or open your router's webpage to see the connected devices to find the ip address. Or use a wifi analizer tool on your phone/tablet.
 ## to do first
+If you are inside your own network you see a link to the menu right above in the webinterface.<br>
 You should start with expanding the filesystem. Go to the menu 'system' and click the button 'expand'.<br>
 After the necessary reboot you should wait for influxDB to run before taking further steps.<br>
 When you go to ****menu->databases**** you click 'choose action->healthcheck influx' to find out if influxDB is running.
