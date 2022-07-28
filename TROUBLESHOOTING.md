@@ -7,7 +7,10 @@ If you installed v3_3 via the sd image, zram is already installed so you don't n
 You can download this software patch here: [ecu_swupgrade_zram.tar](https://1drv.ms/u/s!AkMG5FvUwhedi2PFOUDRJR9RuR7y?e=URMg97) <br>
 and install it via ****menu->system->update**** just like a normal software upgrade.
 
-or<br>
+***OR*** burn sd-card image v3_3 or above (don't forget to backup your databases/settings)
+
+***OR*** do the following:
+
 ssh into your ecu, login als root. you are in the directory /root. Now:
 
 _git clone https://github.com/foundObjects/zram-swap.git_<br>
