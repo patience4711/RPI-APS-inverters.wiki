@@ -1,5 +1,7 @@
 ## Issues
 When you run into troubles, please first check the issues before opening a new issue.
+## forgot administrator password
+If you type http://your_ecu_ip/recovery/recover.php you will enter a secret page where you can drop your wifi credentials. At reboot the accesspoint RadioAP is started. Now you can enter a new password.
 ## pairing fails
 The zigbee seem to work but pairing does not succeed.
 - change the ecu-id to D8A3011B9780 , this ID has proven to work. 
