@@ -1,4 +1,4 @@
-There are several ways we can communicate with the system or get information.
+There are several ways we can communicate with the system or retrieve information from it.
 ### webinterface
 The webinterface provides all information and has pages to do all settings. The settings pages are only accessible from inside your network and only when you know the password.
 ### http request
