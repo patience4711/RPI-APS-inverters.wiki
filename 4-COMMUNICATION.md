@@ -5,4 +5,4 @@ The webinterface provides all information and has pages to do all settings. The 
 This request only work from inside your network.
 - We can query inverterdata via the request ****íp_of_ecu/recovery/getInverter.php?inv=x'****. This returnes a json with all data.
 ### mosquitto
-The data is broadcasted via mosquitto in a user defined format. 
+The data is broadcasted via mosquitto in a json format. The user can choose from 5 pretty generic formats, this covers most of the demands from home automation systems. Please click 'help' in the mosquitto page to see which formats are available.
