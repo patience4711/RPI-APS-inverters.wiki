@@ -1,9 +1,8 @@
 ## registering
-Go to ****menu->inverters****, click add and fill-up the form. You should provide a 12 characters inverter serial nr. which can be found on the housing of the inverter. When ready click save, a file will be saved with the inverterdata. 
+Go to ****menu->inverters****, click add and fill-up the form. You should provide a 12 characters inverter serial nr. which can be found on the housing of the inverter. For each channel that has a solar panel connected you should click the checkbox. When ready click save, a file will be saved with the inverterdata. 
 <br>Now you can wipe eventual data in the database for this inverter. Go to ****menu->databases****, choose the inverter number an choose wipe values of both invData and invEnergy.<br>
 As a result you will have a fresh registered inverter with empty databases.
 ![inv_reg](https://user-images.githubusercontent.com/12282915/172847623-80232d19-05ee-4c9f-8952-7bc43c7d74fa.jpg)
-
 
 ## pairing
 The inverter should be binded (paired) to the Zigbee network. First the Zigbee hardware should be wired and checked. <br>
