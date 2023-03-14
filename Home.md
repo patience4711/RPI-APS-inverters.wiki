@@ -3,7 +3,7 @@ If there are issues regarding the zigbee module, please read the issues there to
 <br><br>
 Editing the settings is only possible from inside your own wifi network. The link to the menu is not present when you are outside.
 <br><br>
-As from version 3_0 there is a new usr interface implemented. In the frontpage we get a summary of all inverters and totals. From there we can navigate to the detailed data of an inverter where we can use buttons to see charts and statistics.<br>
+As from version 3_0 there is a new webinterface implemented. In the frontpage we get a summary of all inverters and totals. From there we can navigate to the detailed data of an inverter where we can use buttons to see charts and statistics.<br>
 some screenshots:
 ![Naamloos](https://user-images.githubusercontent.com/12282915/178505723-2d021171-2067-4938-b193-ccf9e4bd2155.jpg)
 
