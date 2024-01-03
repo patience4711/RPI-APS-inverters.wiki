@@ -1,5 +1,5 @@
 ## software upgrade
-The software can be upgraded to new versions without lost of data or settings. Just download the ecu_swupdate-vx_x.tar package and install it. Please see ****menu->system->update****<br>
+The software can be upgraded to new versions without lost of data or settings. Just download the ecu_swupdate-vx_x.tar package and install it. The package contains a script that replaces /var/www/html and /usr/lib/cgi-bin/ecu directories. Please see ****menu->system->update****<br>
 The package will be uploaded first and then installed. Check the results that are displayed in the outputfield for errors.<br>
 Software upgrades are issued as packages like 'ecu_swupdate_v3_2.tar'. It would be wise to make a directory in your computer to save these packages in.  It is harmless to install a package more than once.<br>
 **important** As to versions above 3_1, you should at least install 3_1 (twice!) before you can upgrade to higher versions.
