@@ -25,7 +25,8 @@ The formats 3 and 4 have the retain flag set.
 * dcc = dc current 
 
 ## send topic
-If you define the send topic with a slash ("/") at the end, the idx of the inverter is added. So the topic becomes ****tralala/123****.
+There is a way you can have a different send topic for each inverter. First you go to the inverter settings and fillup a unique IDX number for each inverter, p.e. 111 222 333 if you have 3 inverters. Now, in mqtt settings, if you simply put a slash ("/") behind the send topic, p.e. your/topic/ <br>
+The slash ensures that the idx number is automatically added to the sendtopic. P.e. if you have an inverter with IDX 123, the mosquito message goes to your/topic/123.
 This way you can have a separate topic for each inverter.
 
 ## recipients
