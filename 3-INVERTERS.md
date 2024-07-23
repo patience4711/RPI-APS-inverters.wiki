@@ -8,7 +8,8 @@ As a result you will have a fresh registered inverter with empty databases.
 The inverter should be binded (paired) to the Zigbee network. First the Zigbee hardware should be wired and checked. <br>
 Let's assume you want to pair inverter0. Go to ****menu->inverters**** and click inv0 in the upper menu bar. You should see its data and the status 'unpaired'. Now click 'pair in the menu bar left-below. In the next page you can choose the inverter you like to pair and click 'pair' in the menu bar right below.
 Now the pairing starts and the results are shown in the page.<br>
-If this failes you should check the inverters serial nr. , the wiring and/or move closer to the inverter. If pairing was successfull, the inverters status wil show its short id e.g. 0xAB12. 
+If this failes you should check the inverters serial nr. , the wiring and/or move closer to the inverter. If pairing was successfull, the inverters status wil show its short id e.g. 0xAB12.<br>
+****Please note**** that the pairing sometimes failes when there is no sunshine. It is reported that a yc600 would need 40 watt per panel and a QS1 20 Watt. 
 ## polling
 When the registering and pairing was successfull, the inverter will be polled for data every 5 minutes. The inverter sends the level of produced energy from which an energy increase per 5 minutes is calculated. From this value the power is calculated and both values are saved in the database invData.<br>
 example: 
