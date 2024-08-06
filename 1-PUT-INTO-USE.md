@@ -1,7 +1,7 @@
 You should at least have your raspberry prepared with the sd-card installed. The zigbee module you could connect later.
 ## power up and connect to wifi.
 If you connect the power, the rpi boots and starts an accesspoint that you have to use for the connection with your wifi network.<br>
-Open the wifi settings on your computer/tablet/phone. After a while (this can take several minutes) you will see an accesspoint RPI-ECU. Connect to it with the paswd 'rpiecuabc'. if the AP name is RPI-ECU4, the passwd = rpiecu123. In the versions <4_0 this was RadioAP and rpiradio.
+Open the wifi settings on your computer/tablet/phone. After a while (this can take several minutes) you will see an accesspoint RPI-ECU4. Connect to it with the paswd 'rpiecu123'. if the AP name is RPI-ECU, the passwd = rpiecuabc. In the versions <4_0 this was RadioAP and rpiradio.
 Now browse to http://192.168.4.1/ and enter your wifi credentials as well as a username/password for the security of your webpages. Click save and wait for the reboot button to appear. Click it. note: The security credentials are needed to get access to the settings of your ECU.
 <br>
 Next the Raspberry reboots and tries to connect to your wifi. This may take a while! You can find your Raspberry's ip address by browsing to http://rpiecu.local/. Or open your router's webpage to see the connected devices to find the ip address. Or use a wifi analizer tool on your phone/tablet.
