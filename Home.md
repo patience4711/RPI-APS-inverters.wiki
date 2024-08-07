@@ -6,7 +6,8 @@ Editing the settings is only possible from inside your own wifi network. The lin
 As from version 3_0 there is a new webinterface implemented. In the frontpage we get a summary of all inverters and totals. From there we can navigate to the detailed data of an inverter where we can use buttons to see charts and statistics.<br>
 The latest version v4_0 is build on the latest linux distro (bookworm). This involved a lot of work because everything works differently in this distro.
 some screenshots:
-![Naamloos](https://user-images.githubusercontent.com/12282915/178505723-2d021171-2067-4938-b193-ccf9e4bd2155.jpg)
+![pages](https://github.com/user-attachments/assets/9a0ed130-5ef1-47b8-9cf4-79369c689385)
+
 
 
 
