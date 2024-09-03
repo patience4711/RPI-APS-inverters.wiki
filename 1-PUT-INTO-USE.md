@@ -8,7 +8,8 @@ Next the Raspberry reboots and tries to connect to your wifi. This may take a wh
 ## to do first !!!
 If you are inside your own network you see a link to the menu right above in the webinterface.<br>
 You should start with expanding the filesystem. Go to the menu 'system' and click the button 'expand'.<br>
-After the necessary reboot you should wait for influxDB to run before taking further steps.<br>
+After the necessary reboot you nay find that the info on disk usage not has changed. This is normal, it will be correct after the next reboot.<br>
+You should wait for influxDB to run before taking further steps.<br>
 When you go to ****menu->databases**** you click 'choose action->healthcheck influx' to find out if influxDB is running.
 ## clean databases
 In the disk image there is data from my inverter0 present so this should be wiped. Go to ****menu->databases**** and make sure influxdb is running by using the 'healthcheck influxdb' command.<br>
