@@ -13,4 +13,19 @@ The procedure is as follows (assuming you have an extra sd-card):
 - install the new sd-card (or rewrite the old one first) and boot up the system. Expand the filesystem and reboot.
 - wait until influxDB is running (****menu->databases->healthcheck influx****).
 - restore the databases. Please see [restore](https://github.com/patience4711/RPI-APS-inverters/wiki/DATABASES#restore)
-- check if succeeded by doing a query, sometimes it failes and you have to do it again. 
+- check if succeeded by doing a query, sometimes it failes and you have to do it again.
+## add zram
+If you want to add zram you need to ssh into your rpi-ecu. Than issue the following commands: 
+* apt install zram-tools
+
+* nano /etc/sysctl.conf and add the following 4 lines<br>
+    vm.vfs_cache_pressure=500<br>
+    vm.swappiness=100<br>
+    vm.dirty_background_ratio=1<br>
+    vm.dirty_ratio=50<br>
+
+* sysctl --system  (or reboot)
+
+check with sudo cat /proc/swaps, you should see a zram entry.<br>
+For more info visit https://linuxblog.io/raspberry-pi-performance-add-zram-kernel-parameters/ 
+ 
