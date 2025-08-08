@@ -12,4 +12,7 @@ You will not see the effect immediately because the inverter is polled once in 5
 
 If you want to be sure about the power settings you can go to console and use the query inverter command, this will output the maxpower as set for this inverter.
 
+## REMEMBER ##
+Once this value is set, it is retained in the inverter so it could be convenient to reset it to a high value, say 500 at the end of each day. However you should do this before the inverter goes down, well before dark. 
+
  
