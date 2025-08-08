@@ -1,0 +1,15 @@
+## PRINCIPLE ##
+As from version RPI-ECU-v3_5 we have the opportunity to set a maximum output for an inverter. This means when we set max power to 20 (wwich is the minimum value), each channel produces max 20W. This means total inverter 40W.
+
+This is an interesting feature in countries where you have to pay for power deliveries to the grid. To avoid this, we now can setup a zero-production environment and let our domotica guard it.
+
+## SETTING A THROTLLE VALUE ##
+In the menu page there is a link 'throttling' via this you enter a webui 'throttling'.
+Here you can see your inverters and the configured throttle values (-1 means not available).
+Now choose a value for a certain inverter and save it. The debug info shows if the command was handled successfully.
+
+You will not see the effect immediately because the inverter is polled once in 5 minutes and the power it produces is calculated as an average over these invervalls. After max 2 polls you can see in the power chart that the output stabelizes on your value.
+
+If you want to be sure about the power settings you can go to console and use the query inverter command, this will output the maxpower as set for this inverter.
+
+ 
