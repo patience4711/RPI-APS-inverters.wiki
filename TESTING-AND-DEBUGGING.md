@@ -11,6 +11,21 @@ The zigbee commands have the following format:
 When we issue a command via console this only contains the command and the data e.g. '2710AABBCC'.
 The 'FE', length and checksum are added by the software. look at sendCmd.
 
+
+## Inverter query
+You can send special commands to your inverter to find out its model nr and sw version.
+The template is 2401**XXXX**1414060001000F13**XXXXXXXXXXXX**FBFB06DC000000000000E2FEFE
+you have to swap the highlighted parts with your own data: the XXX is the inverter id <br>
+you can find in the inverterspage in the status field, e.g. 0x3A0B. The ECU ID you find<br> 
+in the settings page. When this says f.i. D6B3011B9780 you have to reverse it like so: 80971B01B3D6
+Now the command looks like <br>
+2401**3A0B**1414060001000F13**80971B01B3D6**FBFB06DC000000000000E2FEFE <br>
+in the console you put this in the argument field and choose 'send custom command'.
+
+
+
+
+
 ## Zigbee loopback
 To test if the zigbee module is correctly wired, we can issue a zigbee command like '2710AABBCC'. The console shows:
 * running testZigbee.cgi
