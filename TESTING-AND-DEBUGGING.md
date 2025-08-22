@@ -14,17 +14,21 @@ The 'FE', length and checksum are added by the software. look at sendCmd.
 
 ## Inverter query
 You can send special commands to your inverter to find out its model nr and sw version.
-The template is 2401**XXXX**1414060001000F13**XXXXXXXXXXXX**FBFB06DC000000000000E2FEFE
-you have to swap the highlighted parts with your own data: the XXX is the inverter id <br>
+The template is 2401**XXXX**1414060001000F13**XXXXXXXXXXXX**FBFB06DC000000000000E2FEFE<br>
+You have to swap the highlighted parts with your own data: the XXX is the inverter id <br>
 you can find in the inverterspage in the status field, e.g. 0x3A0B. The ECU ID you find<br> 
 in the settings page. When this says f.i. D6B3011B9780 you have to reverse it like so: 80971B01B3D6
 Now the command looks like <br>
 2401**3A0B**1414060001000F13**80971B01B3D6**FBFB06DC000000000000E2FEFE <br>
 in the console you put this in the argument field and choose 'send custom command'.
 
-
-
-
+You will get a response, locate FBFB and remove everything before that. You'l have now something like:<br>
+FBFB 09 DC 08 00070200B000000000FEFE3A100EFA  which we can analyze:  
+FBFB = start of payload<br>
+0A(DS3) or 09(YC600) = Data Length <br>
+DC = Request <br>
+20 (DS3) or 08 (YC600) = Model Number (5=YC900CN/YC1000CN, 6=YC900NA/YC1000NA, 7=YC600CN, 8=YC600NA)<br>
+0005(DS3) or 0050(YC600) = Software Version
 
 ## Zigbee loopback
 To test if the zigbee module is correctly wired, we can issue a zigbee command like '2710AABBCC'. The console shows:
