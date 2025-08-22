@@ -1,16 +1,21 @@
 ## PRINCIPLE ##
-As from version RPI-ECU-v3_5 we have the opportunity to set a maximum output for an inverter. This means when we set max power to 20 (wwich is the minimum value), each channel produces max 20W. This means total inverter 40W.
+As from version RPI-ECU-v3_5 we have the opportunity to set a maximum output for an inverter. This means when we set max power to 20 (wich is the minimum value), each channel produces max 20W. This means total inverter 40W.
 
 This is an interesting feature in countries where you have to pay for power deliveries to the grid. To avoid this, we now can setup a zero-production environment and let our domotica guard it.<br>
 <br>
 ![graph4](https://github.com/user-attachments/assets/546d06c7-8316-423b-b181-c1be4bf8212d)
 
-
-
-## SETTING A THROTLLE VALUE ##
+## SETTING A THROTLLE VALUE VIA THE UI##
 In the menu page there is a link 'throttling' via this you enter a webui 'throttling'.
 Here you can see your inverters and the configured throttle values (-1 means not available).
 Now choose a value for a certain inverter and save it. The debug info shows if the command was handled successfully.
+
+## VIA AN API ##
+if you issue the url **http://ip_of_ecu/throttleAPI.php?inv=0&throttle=320** , the inverter 0 is throttled to 320. 
+## VIA MOSQUITTO (> v5_0)##
+When a message is sent like **{"inverter":0,"throttle":300}** to topic **RPI-EVU/in**, inverter 0 is throttled to 300.
+
+With the API and MQTT commands you could automate the throttling.
 
 You will not see the effect immediately because the inverter is polled once in 5 minutes and the power it produces is calculated as an average over these invervalls. After max 2 polls you can see in the power chart that the output stabelizes on your value.
 
