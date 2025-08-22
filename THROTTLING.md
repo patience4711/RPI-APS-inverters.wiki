@@ -17,9 +17,10 @@ You will not see the effect immediately because the inverter is polled once in 5
 If you want to be sure about the power settings you can go to console and use the query inverter command, this will output the maxpower as set for this inverter.
 
 ## CALIBRATE
-If you experience deviations in the throttle level you can calibrate the value. Go to the inverter page. Here you can fill up a calibration value. This adds a percentage of the value e.g. when you throttle 200W and the calibration is 5, the value becomes 200 x 1.05.
-You have to throttle the inverter after this, otherwise it has no effect.
+If you experience deviations in the throttle level you can calibrate the value. Go to the inverter page. Here you can fill up a THROT CAL value. This adds a percentage of the value e.g. when you throttle 200W and the calibration is 5, the value becomes 200 x 1.05.
+You have to (re-)throttle the inverter after this, otherwise it has no effect.
+
 ## REMEMBER ##
-Once this value is set, it is retained in the inverter so it could be convenient to reset it to a high value, say 500 at the end of each day. However you should do this before the inverter goes down, well before dark. 
+Once the value is programmed in the inverter it is retained. It measn that the inverter is throttled next day where maybe it is not needed. So it might be convenient to reset it to a high value, say 500 at the end of each day. However you should do this before the inverter goes down, well before dark. 
 
  
