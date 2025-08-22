@@ -12,7 +12,7 @@ Now choose a value for a certain inverter and save it. The debug info shows if t
 
 ## VIA AN API ##
 if you issue the url **http://ip_of_ecu/throttleAPI.php?inv=0&throttle=320** , the inverter 0 is throttled to 320. 
-## VIA MOSQUITTO (> v5_0)##
+## VIA MOSQUITTO (> v5_0) ##
 When a message is sent like **{"inverter":0,"throttle":300}** to topic **RPI-EVU/in**, inverter 0 is throttled to 300.
 
 With the API and MQTT commands you could automate the throttling.
