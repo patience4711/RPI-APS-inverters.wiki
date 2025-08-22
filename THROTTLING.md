@@ -21,6 +21,6 @@ If you experience deviations in the throttle level you can calibrate the value. 
 You have to (re-)throttle the inverter after this, otherwise it has no effect.
 
 ## REMEMBER ##
-Once the value is programmed in the inverter it is retained. It measn that the inverter is throttled next day where maybe it is not needed. So it might be convenient to reset it to a high value, say 500 at the end of each day. However you should do this before the inverter goes down, well before dark. 
+Once the value is programmed in the inverter it is retained. It means that the inverter is throttled the next day where maybe it is not needed. So it might be convenient to reset it to a high value, say 500 at the end of each day. However you should do this before the inverter goes down, well before dark. 
 
  
