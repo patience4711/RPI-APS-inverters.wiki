@@ -3,7 +3,7 @@ Furtermore there is a log that shows when erroneous events occurred.
 Via the console we can do various tests and watch the debug info on the screen.
 
 ## debug option
-Some pages have a frame in which debug info is displayed. In the console we can enable this by setting 'set debug' to 1. 
+Some pages have a frame in which debug info is displayed. Via the console we can enable this by setting 'set debug' to 1. 
 
 ## zigbee commands
 The zigbee commands have the following format:
