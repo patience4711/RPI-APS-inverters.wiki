@@ -2,7 +2,7 @@
 The cc25xx module works as our zigbee coordinator. It is controlled by the RPI via its serial port. <br><br>
 At power-up, the coordinator is started with a series of serial commands from the host device (e.g. ESP or Raspberry pi).
 <br>The zigbee coordinator sets up the Zigbee network and binds the slave devices (our inverters). It sends/receives wireless signals to/from our inverters.<br><br>
-These modules have to be flashed with the firmware developped for this purpose by @kadszol (included in the download package).<br>
+These modules have to be flashed with the firmware developped for this purpose by @kadszol [you can find it here](https://github.com/patience4711/RPI-APS-inverters/blob/main/cc25xx_firmware.zip).<br>
   
 ## flashing the cc25xx firmware
 We can make use of a cc2530 or cc2531 zigbee module. 
